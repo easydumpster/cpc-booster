@@ -1,0 +1,6 @@
+Flask>=2.3.2
+gspread>=5.8.0
+google-auth>=2.23.0
+google-cloud-secret-manager>=2.16.0
+google-ads>=21.0.0
+gunicorn
